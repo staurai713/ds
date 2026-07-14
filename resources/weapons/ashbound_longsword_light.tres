@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CombatAction" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/combat_action.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"ashbound_longsword_light"
+kind = 0
+stamina_cost = 16.0
+damage_multiplier = 1.0
+poise_damage = 10.0
+startup_seconds = 0.16
+active_seconds = 0.18
+recovery_seconds = 0.32
+combo_next = Array[StringName]([&"ashbound_longsword_heavy"])
+animation_name = &"attack_light_01"
+audio_event = &"blade_light"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CharacterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/rpg/character_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+character_name = "Cinder Vagrant"
+origin_class = &"cinder_vagrant"
+level = 1
+attributes = {&"vigor": 12, &"endurance": 13, &"might": 11, &"finesse": 9, &"will": 8, &"resolve": 10}

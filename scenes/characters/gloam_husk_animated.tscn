@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://gloamhuskanimated"]
+[ext_resource type="Script" path="res://scripts/characters/animated_character_rig.gd" id="1"]
+[node name="AnimatedCharacterRig" type="Node3D"]
+script = ExtResource("1")
+rig_style = 1
+scale_multiplier = 0.95
+weapon_length = 0.95

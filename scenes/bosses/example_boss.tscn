@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://boss"]
+[ext_resource type="Script" path="res://scripts/bosses/boss_controller.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/components/stamina_component.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/components/health_component.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/combat/combatant.gd" id="4"]
+[node name="VeyrTheBellWarden" type="CharacterBody3D" groups=["lock_targets"]]
+script = ExtResource("1")
+boss_id = &"veyr_bell_warden"
+reward_item_id = &"bell_warden_cinder"
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_name_in_owner=true]
+[node name="StaminaComponent" type="Node" parent="." unique_name_in_owner=true]
+script = ExtResource("2")
+max_stamina = 220.0
+[node name="HealthComponent" type="Node" parent="." unique_name_in_owner=true]
+script = ExtResource("3")
+max_health = 1200.0
+actor_id = &"veyr_bell_warden"
+[node name="Combatant" type="Node" parent="." unique_name_in_owner=true]
+script = ExtResource("4")
+poise = 140.0

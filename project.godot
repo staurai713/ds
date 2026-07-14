@@ -1,0 +1,36 @@
+; Engine configuration file.
+; Godot 4.7 project descriptor for Ebon Ashes: Veil of the Starless Crown.
+
+config_version=5
+
+[application]
+config/name="Ebon Ashes"
+config/description="Original dark fantasy action RPG framework."
+run/main_scene="res://scenes/levels/test_arena.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[autoload]
+GameEvents="*res://scripts/systems/game_events.gd"
+SaveManager="*res://scripts/save/save_manager.gd"
+AudioBusRouter="*res://scripts/audio/audio_bus_router.gd"
+
+[rendering]
+renderer/rendering_method="forward_plus"
+environment/defaults/default_clear_color=Color(0.015, 0.012, 0.018, 1)
+lights_and_shadows/directional_shadow/size=8192
+global_illumination/gi/use_half_resolution=false
+
+[input]
+move_forward={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":87)]}
+move_back={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":83)]}
+move_left={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":65)]}
+move_right={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":68)]}
+light_attack={"deadzone":0.5,"events":[Object(InputEventMouseButton,"button_index":1)]}
+heavy_attack={"deadzone":0.5,"events":[Object(InputEventMouseButton,"button_index":2)]}
+block={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":81)]}
+parry={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":69)]}
+dodge={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":32)]}
+sprint={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":4194325)]}
+lock_on={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":70)]}
+interact={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":82)]}
+quick_item={"deadzone":0.5,"events":[Object(InputEventKey,"physical_keycode":49)]}
